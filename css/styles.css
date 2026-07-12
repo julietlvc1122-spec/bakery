@@ -1,0 +1,108 @@
+* {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: coral;
+  color: white;
+  border: 2px solid black;
+  height: 80px;
+}
+.container ul {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex: 0 0 40%;
+  align-content: center;
+}
+.title:first-child {
+  flex: 7;
+  display: flex;
+  font-size: 60px;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}
+.child:last-child {
+  flex: 3;
+}
+.title,
+.child {
+  min-width: none;
+  display: flex;
+  flex: 1.7 1 0%;
+  width: 100%;
+  height: 100%;
+  justify-content: end;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+a:hover {
+  color: purple;
+  text-decoration: underline;
+}
+nav {
+  text-align: end;
+  gap: 30px;
+  flex: 0 0 60%;
+  padding-left: 0px;
+  align-items: center;
+}
+h1 {
+  font-size: 25px;
+  font-weight: 800px;
+  text-transform: uppercase;
+}
+.foodtype {
+  display: flex;
+  justify-self: left;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+}
+.food {
+  /* border-color: aqua; */
+  border-radius: 4px;
+  background-color: teal;
+  list-style: none;
+  font-size: 22px;
+  color: white;
+  width: 100px;
+  height: 50px;
+  text-align: left;
+  align-content: center;
+}
+.main {
+  display: flex;
+  flex-direction: row;
+  margin-top: 40px;
+  margin-bottom: 240px;
+
+  gap: 20px;
+}
+.body {
+  border: 2px solid black;
+  padding-left: 20px;
+}
+.testimonial {
+  background-color: red;
+  background-color: rgba(255, 0, 0, 0.2);
+  width: max-content;
+}
+footer {
+  margin-top: auto;
+  background-color: coral;
+  color: white;
+  text-align: center;
+  height: 50px;
+  font-size: 20px;
+  border: 2px solid black;
+  bottom: auto;
+  /* padding-top: 40px; */
+}
